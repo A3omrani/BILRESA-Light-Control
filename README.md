@@ -1,5 +1,9 @@
 # BILRESA Light Control
 
+![BILRESA scroll wheel controlling brightness, white temperature and RGB color](images/bilresa-light-control.png)
+
+*Illustration of the three-channel controls; the white-temperature range shown is the tested Govee H6076 range.*
+
 A lightweight, dependency-free Home Assistant automation blueprint for the IKEA BILRESA scroll wheel (three-channel Matter remote). Designed for daily use: dimming, warm/cool white and RGB color on one remote.
 
 [![Import blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FA3omrani%2FBILRESA-Light-Control%2Fblob%2Fmain%2Fblueprints%2Fbilresa_light_control.yaml)
